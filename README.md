@@ -15,7 +15,7 @@
 - ✍️ Tech writer on [Kickside Blog](https://www.kickside.rw)
 - 🛒 Built [Kickside Store](https://shop.kickside.rw) — a digital marketplace for Rwanda  
 - 🛠️ Creator of [Fixo RW](https://fixo.rw) — remote tech support platform  
-- 📬 **Contact**: `ndahimana154@gmail.com` | WhatsApp: `+250 788 992 301`
+- 📬 **Contact**: `ndahimana154@gmail.com` | WhatsApp: `+250 788 923 011`
 
 ## 🧠 Skills & Tools
 
