@@ -8,22 +8,23 @@
 ---
 
 ## 🎯 About Me
+
 - 🔭 Building AI-driven platforms @ **Kickside Reinnovation**
 - 🌱 Currently learning **Flask** for AI model deployment
 - 🏆 **Andela Technical Leadership Program** Alumni
 - 🧠 Passionate about scalable software & digital infrastructure
 - ✍️ Tech writer on [Kickside Blog](https://www.kickside.rw)
-- 🛒 Built [Kickside Store](https://shop.kickside.rw) — a digital marketplace for Rwanda  
-- 🛠️ Creator of [Fixo RW](https://fixo.rw) — remote tech support platform  
+- 🛒 Built [Kickside Store](https://shop.kickside.rw) — a digital marketplace for Rwanda
+- 🛠️ Creator of [Fixo RW](https://fixo.rw) — remote tech support platform
 - 📬 **Contact**: `ndahimana154@gmail.com` | WhatsApp: `+250 788 923 011`
 
 ## 🧠 Skills & Tools
 
-| Frontend | Backend | Database | DevOps |
-|---------|---------|----------|--------|
-| ![React](https://img.shields.io/badge/React-007acc?style=for-the-badge&logo=react&logoColor=white) | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white) | ![MongoDB](https://img.shields.io/badge/MongoDB-4DB33D?style=for-the-badge&logo=mongodb&logoColor=white) | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) |
-| ![Redux](https://img.shields.io/badge/Redux-593d88?style=for-the-badge&logo=redux&logoColor=white) | ![Express](https://img.shields.io/badge/Express-303030?style=for-the-badge&logo=express&logoColor=white) | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) | ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) |
-| ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) | ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white) |   |   |
+| Frontend                                                                                                          | Backend                                                                                                  | Database                                                                                                          | DevOps                                                                                                |
+| ----------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- |
+| ![React](https://img.shields.io/badge/React-007acc?style=for-the-badge&logo=react&logoColor=white)                | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white) | ![MongoDB](https://img.shields.io/badge/MongoDB-4DB33D?style=for-the-badge&logo=mongodb&logoColor=white)          | ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white) |
+| ![Redux](https://img.shields.io/badge/Redux-593d88?style=for-the-badge&logo=redux&logoColor=white)                | ![Express](https://img.shields.io/badge/Express-303030?style=for-the-badge&logo=express&logoColor=white) | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white) | ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)          |
+| ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white) | ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)       |                                                                                                                   |                                                                                                       |
 
 ---
 
@@ -59,7 +60,7 @@
 ## 💭 Dev Quote
 
 > _"Programming isn't about what you know; it's about what you can figure out."_  
-> — **Chris Pine**, *Learn to Program*
+> — **Chris Pine**, _Learn to Program_
 
 ---
 
