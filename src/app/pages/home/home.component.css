@@ -1,0 +1,145 @@
+/* Smooth animations */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes pulse {
+
+    0%,
+    100% {
+        opacity: 0.25;
+    }
+
+    50% {
+        opacity: 0.5;
+    }
+}
+
+@keyframes float {
+
+    0%,
+    100% {
+        transform: translateY(0px);
+    }
+
+    50% {
+        transform: translateY(-20px);
+    }
+}
+
+:host {
+    animation: fadeInUp 0.8s ease-out;
+}
+
+/* Animated floating elements */
+.animate-pulse {
+    animation: pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* Smooth scroll behavior */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Button hover effects */
+button {
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+button:before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.1);
+    transition: left 0.5s ease;
+    z-index: -1;
+}
+
+button:hover:before {
+    left: 100%;
+}
+
+/* Gradient text animation */
+@keyframes gradientShift {
+    0% {
+        background-position: 0% center;
+    }
+
+    50% {
+        background-position: 100% center;
+    }
+
+    100% {
+        background-position: 0% center;
+    }
+}
+
+.bg-gradient-text {
+    background: linear-gradient(90deg, #ec4899, #d946ef, #06b6d4);
+    background-size: 200% auto;
+    animation: gradientShift 3s ease infinite;
+}
+
+/* Smooth transitions */
+a {
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+a:hover {
+    transform: translateX(5px);
+}
+
+/* Backdrop blur support */
+@supports (backdrop-filter: blur(10px)) {
+    .backdrop-blur-sm {
+        backdrop-filter: blur(10px);
+    }
+}
+
+/* Gradient borders */
+@keyframes borderGradient {
+    0% {
+        border-color: rgba(236, 72, 153, 0.5);
+    }
+
+    50% {
+        border-color: rgba(168, 85, 247, 0.5);
+    }
+
+    100% {
+        border-color: rgba(6, 182, 212, 0.5);
+    }
+}
+
+/* Vibrant color transitions */
+.group:hover {
+    animation: borderGradient 2s ease-in-out infinite;
+}
+
+/* Image hover scale with perspective */
+img {
+    transition: transform 0.5s cubic-bezier(0.23, 1, 0.320, 1);
+}
+
+/* Professional shadow effects */
+.shadow-gradient {
+    box-shadow: 0 20px 50px rgba(236, 72, 153, 0.3);
+    transition: box-shadow 0.3s ease;
+}
+
+.shadow-gradient:hover {
+    box-shadow: 0 30px 70px rgba(168, 85, 247, 0.4);
+}
